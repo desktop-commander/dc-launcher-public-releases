@@ -600,12 +600,14 @@ figcaption {
 
 .step-with-image {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) min(42%, 22rem);
+  grid-template-columns: minmax(0, 1fr) min(44%, var(--step-image-width, 28rem));
   align-items: start;
   gap: .9rem clamp(1rem, 4vw, 3rem);
 }
 
-.step-figure { width: min(100%, 22rem); }
+.step-with-tray { --step-image-width: 19rem; }
+
+.step-figure { width: min(100%, var(--step-image-width, 28rem)); }
 
 .step-figure .screenshot { border-radius: .5rem; }
 
