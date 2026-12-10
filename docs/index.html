@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Download Desktop Commander for Mac, Windows, or Linux. Use DC Launcher to connect your computer to your AI chat and keep it available in the background.">
+  <meta name="color-scheme" content="dark">
+  <title>Download Desktop Commander | DC Launcher</title>
+  <link rel="icon" href="assets/desktop-commander.png" type="image/png">
+  <link rel="preload" href="assets/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="https://desktopcommander.app/">
+        <img src="assets/desktop-commander.png" alt="" width="34" height="34">
+        <span>Desktop Commander</span>
+      </a>
+      <nav aria-label="On this page">
+        <a href="#download">Download</a>
+        <a href="#setup">Setup</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> DC Launcher</p>
+        <h1 id="hero-title">Use your computer <span>from AI chat.</span></h1>
+        <p class="hero-intro">Ask ChatGPT or Claude to find files, organize folders, or run a command on your computer. DC Launcher is the app that connects your computer and keeps it available in the background.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#download">Download Desktop Commander <span aria-hidden="true">↓</span></a>
+          <a class="button button-quiet" href="#setup">How setup works <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <div class="hero-stage">
+          <a class="screenshot-link" href="assets/launcher-device.webp" aria-label="Open full-size Device screenshot">
+            <img class="screenshot" src="assets/launcher-device.webp" width="1056" height="840" alt="Desktop Commander Device panel on macOS, showing Connected and the Stop and Restart controls.">
+          </a>
+        </div>
+        <figcaption>Device view on macOS, shown with an example account</figcaption>
+      </figure>
+    </section>
+
+    <section class="downloads section-rule" id="download" aria-labelledby="download-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="download-title">Download for your computer</h2>
+          <p>Install it on the computer you want your AI assistant to use.</p>
+        </div>
+        <div class="download-grid">
+          <article class="download-card">
+            <div class="card-title"><h3>macOS</h3><span class="file-type">.pkg</span></div>
+            <p class="platform">Apple silicon (M-series)</p>
+            <p>Open the downloaded package and follow Installer. Look for Desktop Commander in the menu bar at the top of your screen.</p>
+            <a class="download-button" href="https://github.com/desktop-commander/dc-launcher-public-releases/releases/latest/download/Desktop-Commander-arm64.pkg">Download for Mac <span aria-hidden="true">↓</span></a>
+          </article>
+          <article class="download-card">
+            <div class="card-title"><h3>Windows</h3><span class="file-type">.msi</span></div>
+            <p class="platform">64-bit Intel or AMD PC (x64)</p>
+            <p>Open the downloaded installer and follow setup. Find Desktop Commander near the clock. Select the arrow for hidden icons if needed.</p>
+            <a class="download-button" href="https://github.com/desktop-commander/dc-launcher-public-releases/releases/latest/download/Desktop-Commander-Setup-x64.msi">Download for Windows <span aria-hidden="true">↓</span></a>
+          </article>
+          <article class="download-card">
+            <div class="card-title"><h3>Linux</h3><span class="file-type">.deb</span></div>
+            <p class="platform">Ubuntu or Debian (amd64)</p>
+            <p>Open the downloaded package with your software installer. Then open Terminal and run <code>dc-launcher</code> to see the connection status or sign-in link.</p>
+            <a class="download-button" href="https://github.com/desktop-commander/dc-launcher-public-releases/releases/latest/download/desktop-commander_amd64.deb">Download for Linux <span aria-hidden="true">↓</span></a>
+          </article>
+        </div>
+        <p class="download-note">The buttons download the latest installer from GitHub. <a href="#releases">What are GitHub Releases?</a></p>
+      </div>
+    </section>
+
+    <section class="setup section-rule" id="setup" aria-labelledby="setup-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="setup-title">From install to your first request</h2>
+          <p>Link the computer and your AI app to the same Desktop Commander account.</p>
+        </div>
+        <div class="setup-grid">
+          <ol class="steps" role="list">
+            <li>
+              <h3>Open Desktop Commander</h3>
+              <p>Launcher starts after setup when you’re signed in and starts again when you sign in later. Use the menu bar or the icon near the Windows clock to open the <strong>Device</strong> view. On Linux, run <code>dc-launcher</code> in Terminal.</p>
+            </li>
+            <li>
+              <h3>Verify this computer in your browser</h3>
+              <p>When the browser opens, sign in and choose <strong>Verify device</strong>. If the page doesn’t open on Mac or Windows, choose <strong>Open in browser</strong> in the app. On Linux, open the verification link shown in Terminal. Once linked, the Device view on Mac and Windows shows <strong>Connected</strong>.</p>
+            </li>
+            <li>
+              <h3>Connect your AI app</h3>
+              <p><a href="https://desktopcommander.app/#install">Add Remote Desktop Commander to ChatGPT or Claude</a> and sign in with the same Desktop Commander account. If you already connected your AI app, you can go straight to a new chat.</p>
+            </li>
+            <li>
+              <h3>Try a simple request</h3>
+              <p>Open a chat with Desktop Commander connected and try asking:</p>
+              <blockquote>“Use Desktop Commander to list the five largest files in my Downloads folder.”</blockquote>
+            </li>
+          </ol>
+          <aside class="control-panel" aria-labelledby="controls-title">
+            <figure>
+              <a class="screenshot-link" href="assets/launcher-pairing.webp" aria-label="Open full-size device verification screenshot">
+                <img class="screenshot" src="assets/launcher-pairing.webp" width="1056" height="840" alt="Device view waiting for browser verification, with an Open in browser button." loading="lazy">
+              </a>
+              <figcaption>Waiting for device verification on macOS</figcaption>
+            </figure>
+            <div class="control-copy">
+              <h3 id="controls-title">Manage the connection</h3>
+              <p>You can close the panel and keep using Desktop Commander in chat. Choose <strong>Dashboard</strong> to see your devices, or open <strong>Settings</strong> to check for updates or create a support report.</p>
+              <p>To take this computer offline, choose <strong>Stop</strong> in the Device view. On Linux, use <code>dc-launcher status</code> to check the connection and <code>dc-launcher stop</code> to stop it.</p>
+            </div>
+            <figure>
+              <a class="screenshot-link" href="assets/launcher-settings.webp" aria-label="Open full-size Settings screenshot">
+                <img class="screenshot" src="assets/launcher-settings.webp" width="1056" height="840" alt="Desktop Commander Settings on macOS, with options to check for updates and generate a support report." loading="lazy">
+              </a>
+              <figcaption>Desktop Commander on macOS · Settings</figcaption>
+            </figure>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="releases section-rule" id="releases" aria-labelledby="releases-title">
+      <div class="wrap release-layout">
+        <div>
+          <h2 id="releases-title">Downloads and releases on GitHub</h2>
+          <p>GitHub hosts the official installers and a record of what changed in each version. The <strong>Latest</strong> release is the one to choose for a new install. Under <strong>Assets</strong>, choose the <code>.pkg</code> for Mac, the <code>.msi</code> for Windows, or the <code>.deb</code> for Linux. The download buttons above go straight to those files.</p>
+          <p>You can download without a GitHub account. The other files under Assets, such as update files and source archives, can be left alone during setup. Use Desktop Commander and your AI app for the rest of the setup.</p>
+        </div>
+        <div class="release-links">
+          <a class="button button-primary" href="https://github.com/desktop-commander/dc-launcher-public-releases/releases/latest">Latest release <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="https://github.com/desktop-commander/dc-launcher-public-releases/releases">Release history <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section-rule" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-layout">
+        <div class="section-head">
+          <h2 id="faq-title">Common questions</h2>
+          <p>Need a hand? <a href="https://desktopcommander.app/help/support/">Get Desktop Commander support</a>.</p>
+        </div>
+        <div class="questions">
+          <details>
+            <summary>Where did DC Launcher go after I installed it?</summary>
+            <p>The installed app is called <strong>Desktop Commander</strong>. Look in the macOS menu bar or near the Windows clock. To reopen it, search for Desktop Commander in Applications on Mac or in Start on Windows. On Linux, open Terminal and run <code>dc-launcher</code>.</p>
+          </details>
+          <details>
+            <summary>What if my computer is offline?</summary>
+            <p>Make sure it’s awake, connected to the internet, and signed in. Open Desktop Commander and check <strong>Device</strong>. Choose <strong>Start</strong> if the device is stopped. Choose <strong>Connect</strong> to link a device you previously removed, and finish setup in the browser. On Linux, run <code>dc-launcher</code> again. You can also <a href="https://mcp.desktopcommander.app/">check your devices in the dashboard</a>.</p>
+          </details>
+          <details>
+            <summary>What can my AI assistant access?</summary>
+            <p>While the computer is connected, your linked assistant can read and change files and run commands with the access of the user running Launcher. Work runs on your computer. Requests and results pass through Desktop Commander so your AI app can use them. Choose <strong>Stop</strong> to take this computer offline, or <strong>Revoke device</strong> to unlink it. <a href="https://desktopcommander.app/help/security-privacy/data-privacy">Read about data and privacy</a>.</p>
+          </details>
+          <details>
+            <summary>How do I update Desktop Commander?</summary>
+            <p>On Mac or Windows, open <strong>Settings</strong> and choose <strong>Check for updates</strong>. The app restarts to install an available update, which can briefly interrupt work. On Linux, run <code>dc-launcher update</code>.</p>
+          </details>
+          <details>
+            <summary>How else can I install on Linux?</summary>
+            <p>If your software installer can’t open the package, open Terminal in the folder with the downloaded file and run <code>sudo apt install ./desktop-commander_amd64.deb</code>. For an install just for your user, sign in to Ubuntu or Debian and <a href="https://github.com/desktop-commander/dc-launcher-public-releases/releases/latest/download/desktop-commander_linux-amd64-user.tar.gz">download the user install archive</a>, extract it, open Terminal in the folder that contains the extracted <code>desktop-commander</code> folder, and run <code>./desktop-commander/install</code>. This option works without administrator access. If Terminal can’t find <code>dc-launcher</code> after setup, use <code>~/.local/bin/dc-launcher</code> to finish connecting.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-rule">
+    <div class="wrap footer-inner">
+      <a class="brand" href="https://desktopcommander.app/">
+        <img src="assets/desktop-commander.png" alt="" width="26" height="26">
+        <span>Desktop Commander</span>
+      </a>
+      <nav aria-label="Desktop Commander links">
+        <a href="https://mcp.desktopcommander.app/">Dashboard</a>
+        <a href="https://desktopcommander.app/help/">Help center</a>
+        <a href="https://github.com/desktop-commander/dc-launcher-public-releases/releases">GitHub Releases</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
