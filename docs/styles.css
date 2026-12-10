@@ -321,107 +321,150 @@ h1 span {
   height: auto;
 }
 
-.update-diagram {
+.connection-diagram {
   min-width: 0;
-  padding: clamp(1.15rem, 3.2vw, 2.2rem);
+  padding: clamp(1.7rem, 3.2vw, 2.7rem) clamp(1rem, 3vw, 2.2rem);
   border: 1px solid #2c3d5a;
-  border-radius: 24px;
+  border-radius: 30px;
   background:
-    radial-gradient(ellipse at 75% 0%, #233d65, transparent 70%),
+    radial-gradient(ellipse at 18% 44%, #1b3461, transparent 62%),
+    radial-gradient(ellipse at 83% 51%, #13362f, transparent 58%),
     radial-gradient(circle at 1px 1px, #7894be46 1px, transparent 0) 0 0 / 19px 19px,
     #101b2c;
+  text-align: center;
 }
 
-.update-diagram .update-diagram-title {
-  margin: 0 0 1.15rem;
+.connection-diagram .connection-title {
+  margin: 0 0 clamp(1.55rem, 3vw, 2.25rem);
   color: var(--text);
-  font-size: clamp(1.05rem, 2.05vw, 1.45rem);
+  font-size: clamp(1.08rem, 2.05vw, 1.45rem);
   font-weight: 630;
   letter-spacing: -.025em;
-  line-height: 1.2;
+  line-height: 1.24;
+  text-wrap: balance;
 }
 
-.update-diagram-steps {
+.connection-states {
+  --connection-node-size: clamp(4.1rem, 8vw, 5.75rem);
+  position: relative;
   display: grid;
-  gap: .55rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.update-diagram-steps li {
-  --stage-tone: var(--accent);
-  position: relative;
-  display: grid;
-  grid-template-columns: 2rem minmax(0, 1fr);
-  align-items: center;
-  gap: clamp(.55rem, 1.5vw, .95rem);
-  min-height: 4.3rem;
-  padding: .65rem .75rem;
-  border: 1px solid #364d70;
-  border-radius: .7rem;
-  background: #101a2be8;
-}
-
-.update-diagram-steps li:last-child {
-  --stage-tone: var(--green);
-  border-color: #3a635a;
-  background: #112722ed;
-}
-
-.update-diagram-steps li + li::before {
+.connection-states::before,
+.connection-states::after {
   position: absolute;
-  z-index: 1;
-  top: -.6rem;
-  left: 1.65rem;
-  width: .18rem;
-  height: .6rem;
+  top: calc(var(--connection-node-size) / 2); /* Center the line on the circular nodes. */
+  inset-inline: 25%; /* The centers of the two equal columns are at 25% and 75%. */
+  height: 2px;
   border-radius: 1rem;
-  background: var(--stage-tone);
   content: "";
 }
 
-.update-diagram-icon {
+.connection-states::before { background: #35506a; }
+
+.connection-states::after {
+  background: linear-gradient(90deg, var(--accent), var(--green));
+  opacity: .8;
+  transform-origin: left center;
+}
+
+.connection-states li {
+  --stage-tone: var(--accent);
+  --node-edge: #526e9f;
+  --node-glow: #243f70;
   display: grid;
-  width: 2rem;
-  height: 2rem;
+  justify-items: center;
+  align-content: start;
+  gap: .35rem;
+  padding-inline: .25rem;
+}
+
+.connection-states li + li {
+  --stage-tone: var(--green);
+  --node-edge: #3a7062;
+  --node-glow: #19493e;
+}
+
+.connection-node {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: var(--connection-node-size);
+  aspect-ratio: 1;
+  place-items: center;
+  margin-bottom: .65rem;
+  border: 1px solid var(--node-edge);
+  border-radius: 50%;
+  outline: 1px solid var(--node-edge);
+  outline-offset: .35rem;
+  background: radial-gradient(circle, var(--node-glow), #0d1726);
+  color: var(--stage-tone);
+}
+
+.connection-screen {
+  position: relative;
+  width: 43%;
+  height: 30%;
+  transform: translateY(-.1rem);
+  border: 2px solid currentColor;
+  border-radius: .24rem;
+}
+
+.connection-screen::after {
+  position: absolute;
+  top: calc(100% + .26rem);
+  inset-inline: 26%;
+  height: 2px;
+  border-radius: 1rem;
+  background: currentColor;
+  content: "";
+}
+
+.connection-check {
+  position: absolute;
+  right: 16%;
+  bottom: 20%;
+  display: grid;
+  width: 1.25rem;
+  height: 1.25rem;
   place-items: center;
   border: 1px solid currentColor;
-  border-radius: .48rem;
-  color: var(--stage-tone);
-  font-size: 1.09rem;
+  border-radius: 50%;
+  background: #0e1828;
+  font-size: .75rem;
   line-height: 1;
 }
 
-.update-diagram-steps strong {
-  display: block;
+.connection-states strong {
   color: var(--stage-tone);
-  font-size: .99rem;
   font-weight: 630;
   line-height: 1.3;
 }
 
-.update-diagram-steps div span {
-  display: block;
-  margin-top: .13rem;
-  color: var(--muted);
+.connection-states p {
+  max-width: 20ch;
   font-size: .83rem;
   line-height: 1.4;
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .update-diagram-steps li:nth-child(2) .update-diagram-icon {
-    animation: update-diagram-pulse .8s ease-out .5s both;
-  }
-
-  .update-diagram-steps li:last-child .update-diagram-icon {
-    animation: update-diagram-pulse .8s ease-out 1.2s both;
-  }
+  .connection-node { animation: connection-pulse .8s ease-out .32s both; }
+  .connection-states li + li .connection-node { animation-delay: 1.04s; }
+  .connection-states::after { animation: connection-flow .72s ease-out .48s both; }
 }
 
-@keyframes update-diagram-pulse {
+@keyframes connection-pulse {
   from, to { box-shadow: 0 0 0 0 transparent; }
-  45% { box-shadow: 0 0 0 .22rem currentColor; }
+  45% { box-shadow: 0 0 0 .45rem currentColor; }
+}
+
+@keyframes connection-flow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
 }
 
 figcaption {

@@ -105,29 +105,24 @@
           <a class="button button-quiet" href="#setup">How setup works <span aria-hidden="true">↓</span></a>
         </div>
       </div>
-      <figure class="update-diagram">
-        <figcaption class="update-diagram-title">Connect once. Reconnect automatically.</figcaption>
-        <ol class="update-diagram-steps" role="list">
+      <figure class="connection-diagram">
+        <figcaption class="connection-title">Connect once. Reconnect automatically.</figcaption>
+        <ol class="connection-states" role="list">
           <li>
-            <span class="update-diagram-icon" aria-hidden="true">✓</span>
-            <div>
-              <strong>Connected</strong>
-              <span>Verify this computer once.</span>
-            </div>
+            <span class="connection-node" aria-hidden="true">
+              <span class="connection-screen"></span>
+              <span class="connection-check">✓</span>
+            </span>
+            <strong>Connected</strong>
+            <p>Verify your computer once.</p>
           </li>
           <li>
-            <span class="update-diagram-icon" aria-hidden="true">↻</span>
-            <div>
-              <strong>Updating</strong>
-              <span>Desktop Commander restarts to install the update.</span>
-            </div>
-          </li>
-          <li>
-            <span class="update-diagram-icon" aria-hidden="true">✓</span>
-            <div>
-              <strong>Reconnected</strong>
-              <span>Your computer comes back online with the same account.</span>
-            </div>
+            <span class="connection-node" aria-hidden="true">
+              <span class="connection-screen"></span>
+              <span class="connection-check">✓</span>
+            </span>
+            <strong>Reconnected</strong>
+            <p>Back online after a restart.</p>
           </li>
         </ol>
       </figure>
