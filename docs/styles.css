@@ -30,9 +30,9 @@
 
 body { margin: 0; }
 
-h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3, h4, p, figure { margin: 0; }
 
-h1, h2, h3 {
+h1, h2, h3, h4 {
   font-weight: 630;
   line-height: 1.13;
   letter-spacing: -.035em;
@@ -430,11 +430,6 @@ figcaption {
   font-size: .78rem;
 }
 
-.downloads {
-  padding-block: clamp(2.8rem, 6vw, 5rem);
-  background: #0e131d;
-}
-
 .section-head { margin-bottom: 1.7rem; }
 .section-head p { margin-top: .55rem; }
 
@@ -442,6 +437,7 @@ figcaption {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
+  margin-top: 1rem;
 }
 
 .download-card {
@@ -464,7 +460,7 @@ figcaption {
   gap: .35rem;
 }
 
-.card-title h3 { font-size: 1.45rem; }
+.card-title h4 { font-size: 1.45rem; }
 
 .file-type {
   padding: .13rem .38rem;
@@ -494,16 +490,9 @@ figcaption {
   color: #dfebff;
 }
 
-.download-note {
-  margin-top: 1.25rem;
-  font-size: .875rem;
-}
-
 .setup,
-.releases,
 .faq { padding-block: clamp(3rem, 7vw, 6rem); }
 
-.release-layout,
 .faq-layout {
   display: grid;
   align-items: start;
@@ -512,7 +501,6 @@ figcaption {
 
 .steps {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
   margin: 0;
   padding: 0;
@@ -520,12 +508,7 @@ figcaption {
   counter-reset: step;
 }
 
-.steps li {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: .55rem;
+.steps > li {
   padding: clamp(1.15rem, 2.5vw, 1.7rem);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -533,7 +516,15 @@ figcaption {
   counter-increment: step;
 }
 
-.steps li::before {
+.steps > .download-step { background: #0e131d; }
+
+.step-copy {
+  display: grid;
+  max-width: 67ch;
+  gap: .55rem;
+}
+
+.step-copy::before {
   display: grid;
   width: 2.3rem;
   height: 2.3rem;
@@ -547,21 +538,14 @@ figcaption {
   font: 600 .85rem var(--mono);
 }
 
-.steps .step-wide { grid-column: 1 / -1; }
-
-.step-wide p { max-width: 67ch; }
-
-.steps .step-with-tray {
+.step-with-image {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(12rem, 19rem);
-  column-gap: clamp(1rem, 4vw, 3rem);
+  grid-template-columns: minmax(0, 1fr) min(44%, var(--step-image-width, 28rem));
+  align-items: center;
+  gap: .9rem clamp(1rem, 4vw, 3rem);
 }
 
-.step-figure {
-  align-self: stretch;
-  margin-top: auto;
-  padding-top: .65rem;
-}
+.step-with-tray { --step-image-width: 19rem; }
 
 .step-figure .screenshot {
   aspect-ratio: 1.6;
@@ -570,9 +554,6 @@ figcaption {
 }
 
 .tray-figure {
-  grid-column: 2;
-  grid-row: 1 / 5;
-  align-self: center;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -586,24 +567,6 @@ figcaption {
 }
 
 .tray-figure figcaption { margin: 0; }
-
-.releases { background: #0e131d; }
-
-.release-layout {
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
-}
-
-.release-layout p {
-  max-width: 65ch;
-  margin-top: .7rem;
-}
-
-.release-links {
-  display: flex;
-  flex-direction: column;
-  gap: .7rem;
-}
 
 .faq-layout { grid-template-columns: minmax(0, 19rem) minmax(0, 1fr); }
 
@@ -737,15 +700,10 @@ figcaption {
 
   .hero,
   .download-grid,
-  .steps,
-  .release-layout,
+  .step-with-image,
   .faq-layout,
   .footer-main { grid-template-columns: minmax(0, 1fr); }
 
-  .steps .step-with-tray { display: flex; }
-  .tray-figure { align-self: stretch; }
-  .downloads .section-head { margin-bottom: 1.3rem; }
-  .release-links { flex-direction: row; flex-wrap: wrap; }
   .footer-main { gap: 1.7rem; }
 }
 
