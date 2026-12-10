@@ -323,6 +323,7 @@ h1 span {
 
 .connection-diagram {
   min-width: 0;
+  container-type: inline-size;
   padding: clamp(1.7rem, 3.2vw, 2.7rem) clamp(1rem, 3vw, 2.2rem);
   border: 1px solid #2c3d5a;
   border-radius: 30px;
@@ -449,6 +450,27 @@ h1 span {
   max-width: 20ch;
   font-size: .83rem;
   line-height: 1.4;
+}
+
+@container (max-width: 14rem) {
+  .connection-states {
+    --connection-node-size: 2.6rem;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.35rem;
+  }
+
+  .connection-states::before,
+  .connection-states::after { display: none; }
+
+  .connection-states li { overflow-wrap: anywhere; }
+
+  .connection-check {
+    right: 12%;
+    bottom: 14%;
+    width: .9rem;
+    height: .9rem;
+    font-size: .55rem;
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
