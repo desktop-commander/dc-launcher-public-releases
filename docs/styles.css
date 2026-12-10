@@ -500,8 +500,8 @@ figcaption {
 
 .download-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .55rem;
   margin-top: 1rem;
 }
 
@@ -510,7 +510,7 @@ figcaption {
   min-width: 0;
   align-items: flex-start;
   flex-direction: column;
-  padding: clamp(1rem, 2.3vw, 1.6rem);
+  padding: .65rem;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--surface);
@@ -525,7 +525,7 @@ figcaption {
   gap: .35rem;
 }
 
-.card-title h4 { font-size: 1.45rem; }
+.card-title h4 { font-size: 1.15rem; }
 
 .file-type {
   padding: .13rem .38rem;
@@ -536,11 +536,9 @@ figcaption {
   font-size: .72rem;
 }
 
-.download-card p { margin-bottom: 1rem; }
-
 .download-card .platform {
   margin-top: .3rem;
-  margin-bottom: .7rem;
+  margin-bottom: .4rem;
   color: var(--accent);
   font-size: .84rem;
   font-weight: 560;
@@ -548,6 +546,7 @@ figcaption {
 
 .download-button {
   width: 100%;
+  min-height: 44px;
   margin-top: auto;
   justify-content: space-between;
   border-color: #3b5176;
@@ -566,6 +565,7 @@ figcaption {
 
 .steps {
   display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1rem;
   margin: 0;
   padding: 0;
@@ -574,7 +574,7 @@ figcaption {
 }
 
 .steps > li {
-  padding: clamp(1.15rem, 2.5vw, 1.7rem);
+  padding: .875rem;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--surface);
@@ -585,8 +585,8 @@ figcaption {
 
 .step-copy {
   display: grid;
-  max-width: 67ch;
   gap: .55rem;
+  overflow-wrap: anywhere;
 }
 
 .step-copy::before {
@@ -605,18 +605,12 @@ figcaption {
 
 .step-with-image {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) min(44%, var(--step-image-width, 28rem));
-  align-items: center;
-  gap: .9rem clamp(1rem, 4vw, 3rem);
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: .9rem;
 }
 
-.step-with-tray { --step-image-width: 19rem; }
-
-.step-figure .screenshot {
-  aspect-ratio: 1.6;
-  object-fit: cover;
-  object-position: top;
-}
+.step-figure .screenshot { border-radius: .5rem; }
 
 .tray-figure {
   display: flex;
@@ -719,6 +713,10 @@ figcaption {
   border-top: 1px solid var(--line);
 }
 
+@media (max-width: 70rem) {
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 @media (max-width: 57rem) {
   .header-inner {
     display: grid;
@@ -764,8 +762,7 @@ figcaption {
   .wrap { width: calc(100% - 2rem); }
 
   .hero,
-  .download-grid,
-  .step-with-image,
+  .steps,
   .faq-layout,
   .footer-main { grid-template-columns: minmax(0, 1fr); }
 
