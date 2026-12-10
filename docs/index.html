@@ -3,47 +3,133 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Download Desktop Commander for Mac, Windows, or Linux. Use DC Launcher to connect your computer to your AI chat and keep it available in the background.">
+  <meta name="description" content="Download Desktop Commander and connect your Mac, Windows, or Linux computer to your Desktop Commander account.">
   <meta name="color-scheme" content="dark">
-  <title>Download Desktop Commander | DC Launcher</title>
+  <title>Download Desktop Commander | Connect your computer</title>
   <link rel="icon" href="assets/desktop-commander.png" type="image/png">
   <link rel="preload" href="assets/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="wrap header-inner">
+    <nav class="wrap header-inner" aria-label="Main navigation">
       <a class="brand" href="https://desktopcommander.app/">
         <img src="assets/desktop-commander.png" alt="" width="34" height="34">
         <span>Desktop Commander</span>
       </a>
-      <nav aria-label="On this page">
-        <a href="#download">Download</a>
-        <a href="#setup">Setup</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-    </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden>Menu</button>
+      <div class="site-menu" id="site-menu">
+        <div class="nav-links">
+          <details class="nav-group" name="site-navigation">
+            <summary>Prompts</summary>
+            <div class="nav-dropdown">
+              <div>
+                <h2>Popular prompts</h2>
+                <a href="https://desktopcommander.app/library/prompts/organise-my-downloads-folder/">Organise my Downloads</a>
+                <a href="https://desktopcommander.app/library/prompts/explain-codebase-or-repository/">Explain a codebase</a>
+                <a href="https://desktopcommander.app/library/prompts/create-knowledge-base-folder/">Create knowledge base</a>
+                <a href="https://desktopcommander.app/library/prompts/extract-data-from-pdfs/">Extract data from PDFs</a>
+                <a href="https://desktopcommander.app/library/prompts/">Browse all prompts <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </details>
+          <details class="nav-group" name="site-navigation">
+            <summary>MCP</summary>
+            <div class="nav-dropdown nav-dropdown-wide">
+              <div>
+                <h2>Remote MCP</h2>
+                <a href="https://desktopcommander.app/mcp/chatgpt/">ChatGPT</a>
+                <a href="https://desktopcommander.app/mcp/claude-web/">Claude Web</a>
+                <a href="https://desktopcommander.app/mcp/cursor/">Cursor</a>
+              </div>
+              <div>
+                <h2>Local MCP</h2>
+                <a href="https://desktopcommander.app/mcp/claude-desktop/">Claude Desktop</a>
+                <a href="https://desktopcommander.app/mcp/#installation">Install locally</a>
+              </div>
+              <div class="nav-dropdown-footer">
+                <a href="https://desktopcommander.app/mcp/">Desktop Commander MCP overview <span aria-hidden="true">→</span></a>
+                <a href="https://mcp.desktopcommander.app/">Manage devices</a>
+              </div>
+            </div>
+          </details>
+          <a href="https://desktopcommander.app/pricing/">Pricing</a>
+          <details class="nav-group" name="site-navigation">
+            <summary>Resources</summary>
+            <div class="nav-dropdown nav-dropdown-wide">
+              <div>
+                <h2>Resources</h2>
+                <a href="https://desktopcommander.app/help/">Help center</a>
+                <a href="https://desktopcommander.app/blog/">All articles</a>
+                <a href="https://desktopcommander.app/library/prompts/">Prompt Library</a>
+                <a href="https://desktopcommander.app/mcp/">MCP server</a>
+              </div>
+              <div>
+                <h2>Popular guides</h2>
+                <a href="https://desktopcommander.app/blog/best-mcp-servers/">Best MCP servers</a>
+                <a href="https://desktopcommander.app/blog/what-is-an-mcp-server-and-how-it-works-in-plain-english/">What is an MCP server?</a>
+                <a href="https://desktopcommander.app/blog/zettelkasten-obsidian/">Zettelkasten in Obsidian</a>
+                <a href="https://desktopcommander.app/blog/best-obsidian-plugins/">Best Obsidian plugins</a>
+                <a href="https://desktopcommander.app/blog/obsidian-markdown-cheatsheet-every-syntax-you-actually-need/">Obsidian Markdown cheatsheet</a>
+              </div>
+              <div>
+                <h2>Community &amp; dev</h2>
+                <a href="https://desktopcommander.app/stories/">Community stories</a>
+                <a href="https://discord.gg/UHDxhz49AT">Discord</a>
+                <a href="https://github.com/wonderwhy-er/DesktopCommanderMCP">GitHub</a>
+                <a href="https://desktopcommander.app/careers/">Careers</a>
+                <a href="https://desktopcommander.app/blog/about/">About</a>
+              </div>
+              <div class="nav-dropdown-footer">
+                <a href="https://desktopcommander.app/blog/">View all guides <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </details>
+        </div>
+        <div class="header-actions">
+          <a href="https://mcp.desktopcommander.app/">Manage devices</a>
+          <a class="button button-primary" href="https://desktopcommander.app/#install"><span class="install-mark" aria-hidden="true">›_</span> Install</a>
+        </div>
+      </div>
+    </nav>
   </header>
 
   <main id="main">
     <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> DC Launcher</p>
-        <h1 id="hero-title">Use your computer <span>from AI chat.</span></h1>
-        <p class="hero-intro">Ask ChatGPT or Claude to find files, organize folders, or run a command on your computer. DC Launcher is the app that connects your computer and keeps it available in the background.</p>
+        <h1 id="hero-title">Connect Desktop Commander to your computer <span>without the hassle.</span></h1>
         <div class="actions">
           <a class="button button-primary" href="#download">Download Desktop Commander <span aria-hidden="true">↓</span></a>
           <a class="button button-quiet" href="#setup">How setup works <span aria-hidden="true">↓</span></a>
         </div>
       </div>
-      <figure class="hero-figure">
-        <div class="hero-stage">
-          <a class="screenshot-link" href="assets/launcher-device.webp" aria-label="Open full-size Device screenshot">
-            <img class="screenshot" src="assets/launcher-device.webp" width="1056" height="840" alt="Desktop Commander Device panel on macOS, showing Connected and the Stop and Restart controls.">
-          </a>
-        </div>
-        <figcaption>Device view on macOS, shown with an example account</figcaption>
+      <figure class="update-diagram">
+        <figcaption class="update-diagram-title">Connect once. Reconnect automatically.</figcaption>
+        <ol class="update-diagram-steps" role="list">
+          <li>
+            <span class="update-diagram-icon" aria-hidden="true">✓</span>
+            <div>
+              <strong>Connected</strong>
+              <span>Verify this computer once.</span>
+            </div>
+          </li>
+          <li>
+            <span class="update-diagram-icon" aria-hidden="true">↻</span>
+            <div>
+              <strong>Updating</strong>
+              <span>Desktop Commander restarts to install the update.</span>
+            </div>
+          </li>
+          <li>
+            <span class="update-diagram-icon" aria-hidden="true">✓</span>
+            <div>
+              <strong>Reconnected</strong>
+              <span>Your computer comes back online with the same account.</span>
+            </div>
+          </li>
+        </ol>
       </figure>
     </section>
 
@@ -80,49 +166,45 @@
     <section class="setup section-rule" id="setup" aria-labelledby="setup-title">
       <div class="wrap">
         <div class="section-head">
-          <h2 id="setup-title">From install to your first request</h2>
-          <p>Link the computer and your AI app to the same Desktop Commander account.</p>
+          <h2 id="setup-title">Install and connect your computer</h2>
         </div>
-        <div class="setup-grid">
-          <ol class="steps" role="list">
-            <li>
-              <h3>Open Desktop Commander</h3>
-              <p>Launcher starts after setup when you’re signed in and starts again when you sign in later. Use the menu bar or the icon near the Windows clock to open the <strong>Device</strong> view. On Linux, run <code>dc-launcher</code> in Terminal.</p>
-            </li>
-            <li>
-              <h3>Verify this computer in your browser</h3>
-              <p>When the browser opens, sign in and choose <strong>Verify device</strong>. If the page doesn’t open on Mac or Windows, choose <strong>Open in browser</strong> in the app. On Linux, open the verification link shown in Terminal. Once linked, the Device view on Mac and Windows shows <strong>Connected</strong>.</p>
-            </li>
-            <li>
-              <h3>Connect your AI app</h3>
-              <p><a href="https://desktopcommander.app/#install">Add Remote Desktop Commander to ChatGPT or Claude</a> and sign in with the same Desktop Commander account. If you already connected your AI app, you can go straight to a new chat.</p>
-            </li>
-            <li>
-              <h3>Try a simple request</h3>
-              <p>Open a chat with Desktop Commander connected and try asking:</p>
-              <blockquote>“Use Desktop Commander to list the five largest files in my Downloads folder.”</blockquote>
-            </li>
-          </ol>
-          <aside class="control-panel" aria-labelledby="controls-title">
-            <figure>
+        <ol class="steps" role="list">
+          <li class="step-wide">
+            <h3>Download and install Desktop Commander</h3>
+            <p><a href="#download">Choose the installer for your computer</a>, open the downloaded file, and follow the setup instructions.</p>
+          </li>
+          <li class="step-wide step-with-tray">
+            <h3>Open Desktop Commander</h3>
+            <p>Desktop Commander starts after installation. Select its icon near the Windows clock or in the Mac menu bar. If the Windows icon is hidden, select the taskbar arrow to find it.</p>
+            <p>If it didn’t start, open Desktop Commander from the Windows Start menu or from Applications on Mac. On Linux, run <code>dc-launcher</code> in Terminal.</p>
+            <figure class="step-figure tray-figure">
+              <a class="screenshot-link" href="assets/windows-taskbar.webp" aria-label="Open Windows taskbar screenshot">
+                <img src="assets/windows-taskbar.webp" width="188" height="119" alt="The black Desktop Commander icon in the hidden-icons panel above the Windows taskbar arrow." loading="lazy">
+              </a>
+              <figcaption>Select the Desktop Commander icon in the Windows tray.</figcaption>
+            </figure>
+          </li>
+          <li>
+            <h3>Verify your computer in the browser</h3>
+            <p>Sign in to your Desktop Commander account and select <strong>Verify device</strong>. If the page doesn’t open, choose <strong>Open in browser</strong> in the app on Mac or Windows. On Linux, open the verification link shown in Terminal.</p>
+            <figure class="step-figure">
               <a class="screenshot-link" href="assets/launcher-pairing.webp" aria-label="Open full-size device verification screenshot">
-                <img class="screenshot" src="assets/launcher-pairing.webp" width="1056" height="840" alt="Device view waiting for browser verification, with an Open in browser button." loading="lazy">
+                <img class="screenshot" src="assets/launcher-pairing.webp" width="1056" height="840" alt="Desktop Commander is waiting for browser verification and shows an Open in browser button." loading="lazy">
               </a>
-              <figcaption>Waiting for device verification on macOS</figcaption>
+              <figcaption>Waiting for browser verification on macOS.</figcaption>
             </figure>
-            <div class="control-copy">
-              <h3 id="controls-title">Manage the connection</h3>
-              <p>You can close the panel and keep using Desktop Commander in chat. Choose <strong>Dashboard</strong> to see your devices, or open <strong>Settings</strong> to check for updates or create a support report.</p>
-              <p>To take this computer offline, choose <strong>Stop</strong> in the Device view. On Linux, use <code>dc-launcher status</code> to check the connection and <code>dc-launcher stop</code> to stop it.</p>
-            </div>
-            <figure>
-              <a class="screenshot-link" href="assets/launcher-settings.webp" aria-label="Open full-size Settings screenshot">
-                <img class="screenshot" src="assets/launcher-settings.webp" width="1056" height="840" alt="Desktop Commander Settings on macOS, with options to check for updates and generate a support report." loading="lazy">
+          </li>
+          <li>
+            <h3>Check that your computer is connected</h3>
+            <p>The <strong>Device</strong> view on Mac and Windows will show <strong>Connected</strong>. On Linux, run <code>dc-launcher status</code> in Terminal. You can also see your computer in <a href="https://mcp.desktopcommander.app/">Manage devices</a>.</p>
+            <figure class="step-figure">
+              <a class="screenshot-link" href="assets/launcher-device.webp" aria-label="Open full-size connected device screenshot">
+                <img class="screenshot" src="assets/launcher-device.webp" width="1056" height="840" alt="The Desktop Commander Device view shows Connected with an example account." loading="lazy">
               </a>
-              <figcaption>Desktop Commander on macOS · Settings</figcaption>
+              <figcaption>Connected on macOS, shown with an example account.</figcaption>
             </figure>
-          </aside>
-        </div>
+          </li>
+        </ol>
       </div>
     </section>
 
@@ -144,7 +226,7 @@
       <div class="wrap faq-layout">
         <div class="section-head">
           <h2 id="faq-title">Common questions</h2>
-          <p>Need a hand? <a href="https://desktopcommander.app/help/support/">Get Desktop Commander support</a>.</p>
+          <p>Need a hand? <a href="https://desktopcommander.app/help/">Visit the Help center</a>.</p>
         </div>
         <div class="questions">
           <details>
@@ -161,7 +243,7 @@
           </details>
           <details>
             <summary>How do I update Desktop Commander?</summary>
-            <p>On Mac or Windows, open <strong>Settings</strong> and choose <strong>Check for updates</strong>. The app restarts to install an available update, which can briefly interrupt work. On Linux, run <code>dc-launcher update</code>.</p>
+            <p>On Mac or Windows, open <strong>Settings</strong> and choose <strong>Check for updates</strong>. The app restarts to install an available update, which can briefly interrupt work. On Linux, run <code>dc-launcher update</code>. <a href="assets/launcher-settings.webp">See Settings on macOS</a>.</p>
           </details>
           <details>
             <summary>How else can I install on Linux?</summary>
@@ -173,16 +255,51 @@
   </main>
 
   <footer class="site-footer section-rule">
-    <div class="wrap footer-inner">
-      <a class="brand" href="https://desktopcommander.app/">
-        <img src="assets/desktop-commander.png" alt="" width="26" height="26">
-        <span>Desktop Commander</span>
-      </a>
-      <nav aria-label="Desktop Commander links">
-        <a href="https://mcp.desktopcommander.app/">Dashboard</a>
-        <a href="https://desktopcommander.app/help/">Help center</a>
-        <a href="https://github.com/desktop-commander/dc-launcher-public-releases/releases">GitHub Releases</a>
-      </nav>
+    <div class="wrap">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="https://desktopcommander.app/">
+            <img src="assets/desktop-commander.png" alt="" width="32" height="32">
+            <span>Desktop Commander</span>
+          </a>
+          <p>Read files, run commands, and automate workflows from your AI chat.</p>
+          <nav class="footer-socials" aria-label="Social and package links">
+            <a href="https://github.com/wonderwhy-er/DesktopCommanderMCP">GitHub</a>
+            <a href="https://discord.gg/UHDxhz49AT">Discord</a>
+            <a href="https://www.youtube.com/@EduardsRuzga">YouTube</a>
+            <a href="https://x.com/desktopcommandr">X</a>
+            <a href="https://www.npmjs.com/package/@wonderwhy-er/desktop-commander">npm</a>
+          </nav>
+        </div>
+        <div class="footer-columns">
+          <nav class="footer-column" aria-labelledby="footer-product">
+            <h2 id="footer-product">Product</h2>
+            <a href="https://desktopcommander.app/#install">Install</a>
+            <a href="https://desktopcommander.app/mcp/">MCP Server</a>
+            <a href="https://mcp.desktopcommander.app/">Manage devices</a>
+            <a href="https://status.desktopcommander.app/">Status</a>
+            <a href="https://desktopcommander.app/library/prompts/">Prompt Library</a>
+            <a href="https://desktopcommander.app/pricing/">Pricing</a>
+          </nav>
+          <nav class="footer-column" aria-labelledby="footer-resources">
+            <h2 id="footer-resources">Resources</h2>
+            <a href="https://desktopcommander.app/help/">Help center</a>
+            <a href="https://desktopcommander.app/blog/">Blog</a>
+            <a href="https://desktopcommander.app/best-value-ai/">AI value comparison</a>
+            <a href="https://discord.gg/UHDxhz49AT">Discord</a>
+            <a href="https://github.com/wonderwhy-er/DesktopCommanderMCP">GitHub</a>
+            <a href="https://desktopcommander.app/careers/">Careers</a>
+          </nav>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Desktop Commander.</p>
+        <nav aria-label="Legal and status">
+          <a href="https://status.desktopcommander.app/">Status</a>
+          <a href="https://legal.desktopcommander.app/">Terms</a>
+          <a href="https://legal.desktopcommander.app/">Privacy</a>
+        </nav>
+      </div>
     </div>
   </footer>
 </body>
